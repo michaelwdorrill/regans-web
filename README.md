@@ -2,7 +2,7 @@
 
 A mockup personal site for Regan. A spider weaves a web across a doorway, and the words in the web are part of the silk itself, Charlotte's Web style. Static HTML/CSS/JS with no build step, so it can go straight onto GitHub Pages.
 
-Live: https://michaelwdorrill.github.io/regans-web/ (GitHub Pages, served from `main`; a push to `main` republishes it in about a minute).
+Live: https://regansweb.site (also https://michaelwdorrill.github.io/regans-web/; GitHub Pages, served from `main`; a push to `main` republishes it in about a minute).
 
 ## Run locally
 
