@@ -1,6 +1,6 @@
 # State
 
-**Status (2026-11-28):** Mockup complete and published on GitHub Pages from the `main` branch root.
+**Status (2026-11-28):** Mockup complete and live at https://regansweb.site (GitHub Pages from `main`, domain at Namecheap, HTTPS enforced).
 
 - Landing web, subpages and the December 2026 booking calendar all work on desktop and phone.
 - Michael's real December unavailable times are entered in `js/availability.js`.
